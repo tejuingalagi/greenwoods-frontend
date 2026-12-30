@@ -1,16 +1,19 @@
-# React + Vite
+# Green Woods Real Estate Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real estate website built with React and Vite, with a Spring Boot backend.
+Trainer-assigned project based on a reference website.
 
-Currently, two official plugins are available:
+## Features
+- Home, specifications, floor plans, amenities and gallery pages
+- Enquiry popup and contact forms
+- Admin login using JWT
+- Admin screens to manage enquiries, gallery images and page images
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React, Vite, React Router, Axios, Spring Boot, PostgreSQL, AWS S3
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+1. Start the backend: https://github.com/tejuingalagi/greenwoods-backend
+2. Run `npm install`
+3. Run `npm run dev`
+4. Open http://localhost:5173
